@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_70a3b5ac4f20620e20f42e29f3989027 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_70a3b5ac4f20620e20f42e29f3989027" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_70a3b5ac4f20620e20f42e29f3989027 = L.map(
+                "map_70a3b5ac4f20620e20f42e29f3989027",
+                {
+                    center: [13.733915050000002, 100.47709334999999],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_06fa304e8c0765b83d16a099e88dd169 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_70a3b5ac4f20620e20f42e29f3989027);
+        
+    
+            var marker_cluster_2c41d1327ebc911204facf770143ac39 = L.markerClusterGroup(
+                {}
+            );
+            map_70a3b5ac4f20620e20f42e29f3989027.addLayer(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var marker_d09ab4c6fe8b57c40ed3c2c2b9cc26f6 = L.marker(
+                [13.7503, 100.49118],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_3bf2c264ebee973bc38c18d7b90aa77b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_d09ab4c6fe8b57c40ed3c2c2b9cc26f6.setIcon(icon_3bf2c264ebee973bc38c18d7b90aa77b);
+        
+    
+        var popup_4deab89aedb75582edbf0e7808b62bab = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0ca6f61c7f722683b6ec474231419ff8 = $(`<div id="html_0ca6f61c7f722683b6ec474231419ff8" style="width: 100.0%; height: 100.0%;"><b>Grand Palace / Wat Phra Kaew</b><br>Grand Palace et Temple du Bouddha d'Émeraude. Tenue correcte exigée. Jour 1 matin<br><i>Jour 1 – Bateau / À pied</i></div>`)[0];
+            popup_4deab89aedb75582edbf0e7808b62bab.setContent(html_0ca6f61c7f722683b6ec474231419ff8);
+        
+
+        marker_d09ab4c6fe8b57c40ed3c2c2b9cc26f6.bindPopup(popup_4deab89aedb75582edbf0e7808b62bab)
+        ;
+
+        
+    
+    
+            var marker_a6926b1c90da8a53ca16474b4237ec64 = L.marker(
+                [13.74639, 100.49361],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_c0fab2f1e8245fd38ecd8cfa00bca16a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_a6926b1c90da8a53ca16474b4237ec64.setIcon(icon_c0fab2f1e8245fd38ecd8cfa00bca16a);
+        
+    
+        var popup_7ffe39c43cd22747eeacda9b0114dc21 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a2025a57364ff238dab69a223ecd9b81 = $(`<div id="html_a2025a57364ff238dab69a223ecd9b81" style="width: 100.0%; height: 100.0%;"><b>Wat Pho (Bouddha couché)</b><br>Temple du Bouddha couché, école de massage traditionnelle. Jour 1 matin<br><i>Jour 1 – À pied</i></div>`)[0];
+            popup_7ffe39c43cd22747eeacda9b0114dc21.setContent(html_a2025a57364ff238dab69a223ecd9b81);
+        
+
+        marker_a6926b1c90da8a53ca16474b4237ec64.bindPopup(popup_7ffe39c43cd22747eeacda9b0114dc21)
+        ;
+
+        
+    
+    
+            var marker_49e55650bb8bd99070c04b2c01fead91 = L.marker(
+                [13.746011, 100.489987],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_6a1d1c5deaec39080d42ead4b96ba897 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_49e55650bb8bd99070c04b2c01fead91.setIcon(icon_6a1d1c5deaec39080d42ead4b96ba897);
+        
+    
+        var popup_409d7cafc07d1a0f7535af0e39a2c015 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ba540228aeda05e5cf096f7797c12319 = $(`<div id="html_ba540228aeda05e5cf096f7797c12319" style="width: 100.0%; height: 100.0%;"><b>Tha Tien (jetée) / Traversée vers Wat Arun</b><br>Jetée pour traverser le Chao Phraya vers Wat Arun. Jour 1 après-midi<br><i>Jour 1 – Bateau</i></div>`)[0];
+            popup_409d7cafc07d1a0f7535af0e39a2c015.setContent(html_ba540228aeda05e5cf096f7797c12319);
+        
+
+        marker_49e55650bb8bd99070c04b2c01fead91.bindPopup(popup_409d7cafc07d1a0f7535af0e39a2c015)
+        ;
+
+        
+    
+    
+            var marker_548f16dfdc34f4090b71822718317ea8 = L.marker(
+                [13.74361, 100.48889],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_baf9ed1d82c7f9e4cc22f6b44aaa1538 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_548f16dfdc34f4090b71822718317ea8.setIcon(icon_baf9ed1d82c7f9e4cc22f6b44aaa1538);
+        
+    
+        var popup_f00e34425035203900e6111b138df09a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aed9a5a1b14b46cd283c4efa9256062c = $(`<div id="html_aed9a5a1b14b46cd283c4efa9256062c" style="width: 100.0%; height: 100.0%;"><b>Wat Arun (Temple de l'Aube)</b><br>Superbe temple céramique en bord de fleuve, magnifique au coucher du soleil. Jour 1 après-midi<br><i>Jour 1 – Bateau</i></div>`)[0];
+            popup_f00e34425035203900e6111b138df09a.setContent(html_aed9a5a1b14b46cd283c4efa9256062c);
+        
+
+        marker_548f16dfdc34f4090b71822718317ea8.bindPopup(popup_f00e34425035203900e6111b138df09a)
+        ;
+
+        
+    
+    
+            var marker_6990c8b9dfb8e4c8968a5b64c6d015a8 = L.marker(
+                [13.741136, 100.5083],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_17db40e9e18ef3b04b40e3f2696a3d5c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6990c8b9dfb8e4c8968a5b64c6d015a8.setIcon(icon_17db40e9e18ef3b04b40e3f2696a3d5c);
+        
+    
+        var popup_f9f044fd1bf9ba6abff80e9e04a4e86f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_72de360dcc1ead87a26970dbd21623c5 = $(`<div id="html_72de360dcc1ead87a26970dbd21623c5" style="width: 100.0%; height: 100.0%;"><b>Chinatown (Yaowarat) - street food</b><br>Rue principale Yaowarat pour street-food nocturne. Jour 1 soir<br><i>Jour 1 – Taxi / À pied</i></div>`)[0];
+            popup_f9f044fd1bf9ba6abff80e9e04a4e86f.setContent(html_72de360dcc1ead87a26970dbd21623c5);
+        
+
+        marker_6990c8b9dfb8e4c8968a5b64c6d015a8.bindPopup(popup_f9f044fd1bf9ba6abff80e9e04a4e86f)
+        ;
+
+        
+    
+    
+            var marker_84fcbdf6408936db2e3b873d816e5452 = L.marker(
+                [13.75389, 100.50833],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_afe9b878de31f299e1b4f27f22736f22 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_84fcbdf6408936db2e3b873d816e5452.setIcon(icon_afe9b878de31f299e1b4f27f22736f22);
+        
+    
+        var popup_e0fc568da4a716a48de2ddfb17661ec7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c16d1330b11adf265d8825cc8b2ecf3e = $(`<div id="html_c16d1330b11adf265d8825cc8b2ecf3e" style="width: 100.0%; height: 100.0%;"><b>Wat Saket (Golden Mount)</b><br>Montée panoramique et temple plus calme, idéal matin. Jour 2 matin<br><i>Jour 2 – Taxi / À pied</i></div>`)[0];
+            popup_e0fc568da4a716a48de2ddfb17661ec7.setContent(html_c16d1330b11adf265d8825cc8b2ecf3e);
+        
+
+        marker_84fcbdf6408936db2e3b873d816e5452.bindPopup(popup_e0fc568da4a716a48de2ddfb17661ec7)
+        ;
+
+        
+    
+    
+            var marker_5f451f37723d5947fdf1df23d3014a82 = L.marker(
+                [13.742208, 100.496567],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_4c1796d83f7547471faeafb0413cf3ac = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5f451f37723d5947fdf1df23d3014a82.setIcon(icon_4c1796d83f7547471faeafb0413cf3ac);
+        
+    
+        var popup_a5506ed9b516c36efa5b2827a6f00f78 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d29aec4dce64084cc38465fc618e565c = $(`<div id="html_d29aec4dce64084cc38465fc618e565c" style="width: 100.0%; height: 100.0%;"><b>Pak Khlong Talat (marché aux fleurs)</b><br>Marché aux fleurs 24h, explosion de couleurs — matin ou fin d'aprèm. Jour 2 matin<br><i>Jour 2 – Taxi / Bateau</i></div>`)[0];
+            popup_a5506ed9b516c36efa5b2827a6f00f78.setContent(html_d29aec4dce64084cc38465fc618e565c);
+        
+
+        marker_5f451f37723d5947fdf1df23d3014a82.bindPopup(popup_a5506ed9b516c36efa5b2827a6f00f78)
+        ;
+
+        
+    
+    
+            var marker_d08cb136b12ae964d8be62e6b1803d68 = L.marker(
+                [13.7627, 100.494525],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_cb98b3cb4992b8919a0e865648bfe20a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d08cb136b12ae964d8be62e6b1803d68.setIcon(icon_cb98b3cb4992b8919a0e865648bfe20a);
+        
+    
+        var popup_be7087e3ffb883fc8101b57757be2b01 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9ae3e7b62ca559b003758027a9e325f0 = $(`<div id="html_9ae3e7b62ca559b003758027a9e325f0" style="width: 100.0%; height: 100.0%;"><b>Phra Athit Road</b><br>Rue bohème en bord de fleuve, cafés et live music. Jour 2 après-midi<br><i>Jour 2 – Bateau / À pied</i></div>`)[0];
+            popup_be7087e3ffb883fc8101b57757be2b01.setContent(html_9ae3e7b62ca559b003758027a9e325f0);
+        
+
+        marker_d08cb136b12ae964d8be62e6b1803d68.bindPopup(popup_be7087e3ffb883fc8101b57757be2b01)
+        ;
+
+        
+    
+    
+            var marker_730eb20d8427a2857a2f2f9ff2ab7e42 = L.marker(
+                [13.755556, 100.484167],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_359dc1edd5e773a4e54446c73058269f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_730eb20d8427a2857a2f2f9ff2ab7e42.setIcon(icon_359dc1edd5e773a4e54446c73058269f);
+        
+    
+        var popup_6e7c4ce36bc5581e800d7e14428c3639 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c4751417167113499307869ae734ef6c = $(`<div id="html_c4751417167113499307869ae734ef6c" style="width: 100.0%; height: 100.0%;"><b>Wang Lang Market (Trok Wang Lang)</b><br>Marché local fort en street-food (traverser le fleuve depuis Tha Phra Chan). Jour 2 soir<br><i>Jour 2 – Bateau</i></div>`)[0];
+            popup_6e7c4ce36bc5581e800d7e14428c3639.setContent(html_c4751417167113499307869ae734ef6c);
+        
+
+        marker_730eb20d8427a2857a2f2f9ff2ab7e42.bindPopup(popup_6e7c4ce36bc5581e800d7e14428c3639)
+        ;
+
+        
+    
+    
+            var marker_085412022e9ac05e381b1adecfaa966b = L.marker(
+                [13.73, 100.475],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_b5b4bf4b5a03d8bd580e17b60af219f6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_085412022e9ac05e381b1adecfaa966b.setIcon(icon_b5b4bf4b5a03d8bd580e17b60af219f6);
+        
+    
+        var popup_5ab219b86ad87dfeb6d843f21728ef43 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2181ae7bac1def1c13c611bd4c2e67c2 = $(`<div id="html_2181ae7bac1def1c13c611bd4c2e67c2" style="width: 100.0%; height: 100.0%;"><b>Khlongs de Thonburi - balade en bateau</b><br>Excursion en longtail boat dans les canaux (khlongs) de l'ouest. Jour 3 matin<br><i>Jour 3 – Bateau (excursion)</i></div>`)[0];
+            popup_5ab219b86ad87dfeb6d843f21728ef43.setContent(html_2181ae7bac1def1c13c611bd4c2e67c2);
+        
+
+        marker_085412022e9ac05e381b1adecfaa966b.bindPopup(popup_5ab219b86ad87dfeb6d843f21728ef43)
+        ;
+
+        
+    
+    
+            var marker_73aa7184dc6d51c44c58a4852e5e9da6 = L.marker(
+                [13.74, 100.49139],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_662f87a9432a767901a995bf2612cd39 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_73aa7184dc6d51c44c58a4852e5e9da6.setIcon(icon_662f87a9432a767901a995bf2612cd39);
+        
+    
+        var popup_766e5f045452aa109f0036d14703fe34 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_183511df56f925e83eba5f36c20e5ca2 = $(`<div id="html_183511df56f925e83eba5f36c20e5ca2" style="width: 100.0%; height: 100.0%;"><b>Wat Kalayanamit</b><br>Temple au grand Bouddha assis côté Thonburi, peu touristique. Jour 3 matin<br><i>Jour 3 – Bateau / Taxi</i></div>`)[0];
+            popup_766e5f045452aa109f0036d14703fe34.setContent(html_183511df56f925e83eba5f36c20e5ca2);
+        
+
+        marker_73aa7184dc6d51c44c58a4852e5e9da6.bindPopup(popup_766e5f045452aa109f0036d14703fe34)
+        ;
+
+        
+    
+    
+            var marker_08dae3ed06009f2d9e190251cd318a9d = L.marker(
+                [13.7217, 100.4703],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_ea73b1c36bbe2d9bec6ad2c1571fdf06 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_08dae3ed06009f2d9e190251cd318a9d.setIcon(icon_ea73b1c36bbe2d9bec6ad2c1571fdf06);
+        
+    
+        var popup_374c4d5f23745bdd224831c6adca4fd0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_eef51c9c36af779e46f0b8764ecec000 = $(`<div id="html_eef51c9c36af779e46f0b8764ecec000" style="width: 100.0%; height: 100.0%;"><b>Wat Paknam Phasi Charoen</b><br>Grand chedi et ambiance locale, option pour canaux. Jour 3 après-midi<br><i>Jour 3 – Taxi</i></div>`)[0];
+            popup_374c4d5f23745bdd224831c6adca4fd0.setContent(html_eef51c9c36af779e46f0b8764ecec000);
+        
+
+        marker_08dae3ed06009f2d9e190251cd318a9d.bindPopup(popup_374c4d5f23745bdd224831c6adca4fd0)
+        ;
+
+        
+    
+    
+            var marker_fbf053bb7a4e280b424ffdcf32aeeebb = L.marker(
+                [13.758, 100.497],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_f4b54821ba89bdeb3514d97c493efa51 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fbf053bb7a4e280b424ffdcf32aeeebb.setIcon(icon_f4b54821ba89bdeb3514d97c493efa51);
+        
+    
+        var popup_a0169fbe9bbd5e4164db4080be8ef375 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f5a6a33fb4f3335ef023c21dae9b0e61 = $(`<div id="html_f5a6a33fb4f3335ef023c21dae9b0e61" style="width: 100.0%; height: 100.0%;"><b>Museum of Siam</b><br>Musée interactif sur l'identité thaïe — adapté aux enfants. Jour 3 après-midi<br><i>Jour 3 – Taxi / À pied</i></div>`)[0];
+            popup_a0169fbe9bbd5e4164db4080be8ef375.setContent(html_f5a6a33fb4f3335ef023c21dae9b0e61);
+        
+
+        marker_fbf053bb7a4e280b424ffdcf32aeeebb.bindPopup(popup_a0169fbe9bbd5e4164db4080be8ef375)
+        ;
+
+        
+    
+    
+            var marker_95e5b40524f2c2de8a2ed25fec8704d6 = L.marker(
+                [13.759664, 100.508497],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_861cfb2e97729767bb29402ea1d2cf05 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_95e5b40524f2c2de8a2ed25fec8704d6.setIcon(icon_861cfb2e97729767bb29402ea1d2cf05);
+        
+    
+        var popup_bf19cbf45edd16963e2aaedb45e4d55a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_deb0742ce04bbac3dd54cd7cce584bbe = $(`<div id="html_deb0742ce04bbac3dd54cd7cce584bbe" style="width: 100.0%; height: 100.0%;"><b>Wat Benchamabophit (Temple de marbre)</b><br>Architecture en marbre, plus calme que les gros temples. Jour 4 matin<br><i>Jour 4 – Taxi</i></div>`)[0];
+            popup_bf19cbf45edd16963e2aaedb45e4d55a.setContent(html_deb0742ce04bbac3dd54cd7cce584bbe);
+        
+
+        marker_95e5b40524f2c2de8a2ed25fec8704d6.bindPopup(popup_bf19cbf45edd16963e2aaedb45e4d55a)
+        ;
+
+        
+    
+    
+            var marker_f300ff671c7cc2fb1055323e3be3085d = L.marker(
+                [13.755616, 100.50393],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_d2045e22f35932b116d82549be87af38 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_f300ff671c7cc2fb1055323e3be3085d.setIcon(icon_d2045e22f35932b116d82549be87af38);
+        
+    
+        var popup_ecdbf0bd3172d4d3c66ce6757fc13b1e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_52153381bdc3f93b0b8afaf3aa59bf37 = $(`<div id="html_52153381bdc3f93b0b8afaf3aa59bf37" style="width: 100.0%; height: 100.0%;"><b>Loha Prasat - Wat Ratchanatdaram</b><br>Loha Prasat (temple métallique) unique, très photogénique. Jour 4 matin<br><i>Jour 4 – À pied / Taxi</i></div>`)[0];
+            popup_ecdbf0bd3172d4d3c66ce6757fc13b1e.setContent(html_52153381bdc3f93b0b8afaf3aa59bf37);
+        
+
+        marker_f300ff671c7cc2fb1055323e3be3085d.bindPopup(popup_ecdbf0bd3172d4d3c66ce6757fc13b1e)
+        ;
+
+        
+    
+    
+            var marker_eac32e2e8edd5edb82d97aca55247fb3 = L.marker(
+                [13.7428, 100.5237],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_bb9a48c319250f640f3bc221987f44cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_eac32e2e8edd5edb82d97aca55247fb3.setIcon(icon_bb9a48c319250f640f3bc221987f44cf);
+        
+    
+        var popup_c8f90fa22c79a58a29e7ad11a4873253 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_89936094af8e8ea7645bca541d079126 = $(`<div id="html_89936094af8e8ea7645bca541d079126" style="width: 100.0%; height: 100.0%;"><b>Jim Thompson House</b><br>Maison traditionnelle en teck + collection d'art (visite guidée possible). Jour 4 après-midi<br><i>Jour 4 – BTS / Taxi</i></div>`)[0];
+            popup_c8f90fa22c79a58a29e7ad11a4873253.setContent(html_89936094af8e8ea7645bca541d079126);
+        
+
+        marker_eac32e2e8edd5edb82d97aca55247fb3.bindPopup(popup_c8f90fa22c79a58a29e7ad11a4873253)
+        ;
+
+        
+    
+    
+            var marker_57bccb927214a58d204ab8ef29d3319d = L.marker(
+                [13.730556, 100.541664],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_aa2f55afaaf97399bb4e5e254e09d566 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_57bccb927214a58d204ab8ef29d3319d.setIcon(icon_aa2f55afaaf97399bb4e5e254e09d566);
+        
+    
+        var popup_2af348e7339791a7e171bebf19caa9d9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6bb72502bdc0c0020b87f20ed7bdc4d6 = $(`<div id="html_6bb72502bdc0c0020b87f20ed7bdc4d6" style="width: 100.0%; height: 100.0%;"><b>Lumphini Park</b><br>Grand parc central, aires de jeux et pédalos — détente pour les enfants. Jour 5 après-midi<br><i>Jour 5 – Taxi / MRT</i></div>`)[0];
+            popup_2af348e7339791a7e171bebf19caa9d9.setContent(html_6bb72502bdc0c0020b87f20ed7bdc4d6);
+        
+
+        marker_57bccb927214a58d204ab8ef29d3319d.bindPopup(popup_2af348e7339791a7e171bebf19caa9d9)
+        ;
+
+        
+    
+    
+            var marker_d5a7ea484d2f57ef00fca6c6b26319f8 = L.marker(
+                [13.796667, 100.55],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_e47d20432d55d391de375d6dfe5ad266 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_d5a7ea484d2f57ef00fca6c6b26319f8.setIcon(icon_e47d20432d55d391de375d6dfe5ad266);
+        
+    
+        var popup_a468db023f41879f80ae709eb8ac8a95 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_169fce30f83852acf32e95af53176242 = $(`<div id="html_169fce30f83852acf32e95af53176242" style="width: 100.0%; height: 100.0%;"><b>Or Tor Kor Market</b><br>Marché alimentaire propre et excellent pour déjeuner local (alternative à Chatuchak). Jour 5 matin<br><i>Jour 5 – BTS / Taxi</i></div>`)[0];
+            popup_a468db023f41879f80ae709eb8ac8a95.setContent(html_169fce30f83852acf32e95af53176242);
+        
+
+        marker_d5a7ea484d2f57ef00fca6c6b26319f8.bindPopup(popup_a468db023f41879f80ae709eb8ac8a95)
+        ;
+
+        
+    
+    
+            var marker_47de5924754a55bb06c9779a893e0b6c = L.marker(
+                [13.800497, 100.55083],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_1d8074d7270c4b4b96f8732e35b2506d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_47de5924754a55bb06c9779a893e0b6c.setIcon(icon_1d8074d7270c4b4b96f8732e35b2506d);
+        
+    
+        var popup_ad3bcec3a102e5d3e5275bdeae1f9cf4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ad4f4b3eaa239c1ae3cc72c6b1f037cc = $(`<div id="html_ad4f4b3eaa239c1ae3cc72c6b1f037cc" style="width: 100.0%; height: 100.0%;"><b>Chatuchak Weekend Market (JJ Market)</b><br>Si c'est un week-end : immense marché, street-food et ambiance locale. Jour 5 matin (week-end)<br><i>Jour 5 – BTS</i></div>`)[0];
+            popup_ad3bcec3a102e5d3e5275bdeae1f9cf4.setContent(html_ad4f4b3eaa239c1ae3cc72c6b1f037cc);
+        
+
+        marker_47de5924754a55bb06c9779a893e0b6c.bindPopup(popup_ad3bcec3a102e5d3e5275bdeae1f9cf4)
+        ;
+
+        
+    
+    
+            var marker_20314445377c9c6235bc878f67ddc3bc = L.marker(
+                [13.401, 99.974],
+                {}
+            ).addTo(marker_cluster_2c41d1327ebc911204facf770143ac39);
+        
+    
+            var icon_a0a4269152cac96a5d292d792a585e0e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_20314445377c9c6235bc878f67ddc3bc.setIcon(icon_a0a4269152cac96a5d292d792a585e0e);
+        
+    
+        var popup_46dc0bbacd8ee0901c27ae0a9c149042 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_19452d51c1cb57251ed826e52804870b = $(`<div id="html_19452d51c1cb57251ed826e52804870b" style="width: 100.0%; height: 100.0%;"><b>Marché flottant (Amphawa ou Damnoen Saduak - option)</b><br>Excursion hors-ville : Damnoen Saduak = touristique, Amphawa = plus local (surtout le soir). Demi-journée/ journée<br><i>Jour option – Excursion organisée / Minibus</i></div>`)[0];
+            popup_46dc0bbacd8ee0901c27ae0a9c149042.setContent(html_19452d51c1cb57251ed826e52804870b);
+        
+
+        marker_20314445377c9c6235bc878f67ddc3bc.bindPopup(popup_46dc0bbacd8ee0901c27ae0a9c149042)
+        ;
+
+        
+    
+</script>
+</html>
